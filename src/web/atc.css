@@ -24,12 +24,12 @@ html, body {
 .atc-head {
   display: flex; align-items: baseline; justify-content: space-between; gap: 12px;
   border-bottom: 1px solid var(--no-green-dark);
-  padding-bottom: clamp(2px, 0.8vh, 8px);
+  padding-bottom: var(--page-head-gap);
 }
 .atc-title {
-  font-size: clamp(14px, 3.2vmin, 26px);
-  font-weight: bold;
-  letter-spacing: 0.2em;
+  font-size: var(--page-title-size);
+  letter-spacing: var(--page-title-tracking);
+  color: var(--no-green);
   white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
 }
 .atc-count { font-size: clamp(9px, 1.5vmin, 13px); letter-spacing: 0.15em; color: var(--no-control-text-off); white-space: nowrap; }
